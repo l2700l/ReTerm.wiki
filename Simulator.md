@@ -27,6 +27,7 @@ export type SimulatorProps = {
   };
   fs?: Record<string, any>; // virtual file system
   applications?: Record<string, TermApp>; // applications
+  builtInCommands?: Partial<Record<Commands, boolean>>; // allowed built-in commands
 };
 ```
 
@@ -63,6 +64,7 @@ function App(props) {
       }}
       fs={fs}
       applications={{command: {execute: (message, closeApp, value) => return closeApp('some output')}}}
+      builtInCommands={{whoiam: false, rm: false}}
     />
   );
 }
