@@ -2,6 +2,14 @@
 
 The application system is needed to extend the built-in functionality of the simulator.
 
+## Examples
+
+Sample applications have now been added to the repository and package:
+1. [Cowsay](https://github.com/l2700l/ReTerm/tree/master/src/applications/example/cowsay)
+2. [Nano](https://github.com/l2700l/ReTerm/tree/master/src/applications/example/nano)
+3. [Neofetch](https://github.com/l2700l/ReTerm/tree/master/src/applications/example/neofetch)
+4. [Sl](https://github.com/l2700l/ReTerm/tree/master/src/applications/example/sl)
+
 ## Connecting to a simulator/terminal
 
 To connect an application to the simulator/terminal, pass it through [props applications](https://github.com/l2700l/ReTerm/wiki/Simulator#usage).
@@ -82,11 +90,3 @@ The simulator stops rendering I/O and displays the running application until the
 ## Utils
 
 For more convenient work with the command, there is a built-in method for trimming the first word (starting the application) - getArgs(command: string). It returns an object from an array of arguments and arguments as a string (user input without the first word).
-
-## Examples
-
-Sample applications have now been added to the repository and package:
-1. [Cowsay](https://github.com/l2700l/ReTerm/tree/master/src/applications/example/cowsay)
-2. [Nano](https://github.com/l2700l/ReTerm/tree/master/src/applications/example/nano)
-3. [Neofetch](https://github.com/l2700l/ReTerm/tree/master/src/applications/example/neofetch)
-4. [Sl](https://github.com/l2700l/ReTerm/tree/master/src/applications/example/sl)
